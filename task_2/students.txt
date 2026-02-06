@@ -1,0 +1,10 @@
+S001 JohnDoe 85 90 88 92 87
+S002 JaneSmith 78 82 80 85 79
+S003 BobJohnson 92 95 93 90 96
+S004 AliceBrown 65 70 68 72 66
+S005 CharlieWilson 55 60 58 62 57
+S006 DianaPrince 88 85 90 87 89
+S007 EveAdams 45 50 48 52 47
+S008 FrankMiller 75 78 76 80 74
+S009 GraceLee 98 97 99 96 100
+S010 HenryFord 60 65 63 67 62
